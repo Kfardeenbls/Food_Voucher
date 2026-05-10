@@ -13,16 +13,6 @@ export const labelManager = (label: string): string => {
   return "test";
 };
 
-// export const getValue = (
-//   label: string,
-//   mappedData: { label: string; total_amount: number }[],
-// ) => {
-//   const item = mappedData.find(
-//     (d) => d.label.toLowerCase() === label.toLowerCase(),
-//   );
-//   return item ? item.total_amount : 0;
-// };
-
 type MappedItem = {
   label: string;
   total_amount: number;
