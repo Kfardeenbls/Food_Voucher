@@ -17,6 +17,7 @@ export default function VoucherTable() {
     mainFormData,
     setFinalVoucherTableData,
     additionalCostData,
+    dateData,
   } = useVoucher();
 
   const MULTIPLIER = 12;
@@ -265,6 +266,14 @@ export default function VoucherTable() {
             Edit
           </button>
         )}
+      </div>
+      {/* current date if date is there then show the date or else show Month/Year string */}
+      <div className="mb-4 flex justify-center sm:justify-center">
+        <div className="rounded-lg border border-slate-700 bg-slate-800 px-4 py-2 text-sm font-medium text-slate-200">
+          {dateData.month && dateData.year
+            ? `${dateData.month} ${dateData.year}`
+            : "Month - Year"}
+        </div>
       </div>
 
       <div className="overflow-x-auto ">

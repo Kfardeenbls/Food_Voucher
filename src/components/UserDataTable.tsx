@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { DynamicField } from "@/lib/types";
 import { useVoucher } from "@/context/VoucherContext";
+import DateData from "./DateData";
 
 export default function UserDataTable() {
   const {
@@ -26,8 +27,6 @@ export default function UserDataTable() {
     setUserData(updated);
   };
 
-  //   console.log("userData", userData);
-
   return (
     <div className="bg-slate-900 border border-slate-700 rounded-2xl p-6 mb-6">
       <div className="mb-4">
@@ -36,6 +35,7 @@ export default function UserDataTable() {
         </h2>
         <p className="text-sm text-slate-400">Edit dynamic form data</p>
       </div>
+      <DateData />
       <div className="space-y-2">
         {userData.map((item: DynamicField, index: number) => (
           <div key={item.id}>
